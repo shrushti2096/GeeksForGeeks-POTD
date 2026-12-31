@@ -36,9 +36,9 @@ Explanation: The minimum total time is 20 + 10 + 30 = 60 minutes.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0.26 s  
+**Runtime:** 0.23 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-30T17:57:06.641Z  
+**Submitted:** 2026-12-31T09:58:22.026Z  
 
 ```java
 import java.util.Arrays;
